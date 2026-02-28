@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 *.pkl
+Price/
 venv/
 .env
 .ipynb_checkpoints/
