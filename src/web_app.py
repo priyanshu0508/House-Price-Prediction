@@ -1,36 +1,3 @@
-# from flask import Flask, render_template, request
-# import pickle
-# import pandas as pd
-
-# app = Flask(__name__, template_folder="../templates")
-
-# # Load trained model
-# model = pickle.load(open("models/house_price_model.pkl", "rb"))
-
-# @app.route("/", methods=["GET", "POST"])
-# def index():
-#     prediction = None
-
-#     if request.method == "POST":
-#         data = {
-#             "Area": float(request.form["Area"]),
-#             "Bedrooms": int(request.form["Bedrooms"]),
-#             "Bathrooms": int(request.form["Bathrooms"]),
-#             "Age": int(request.form["Age"]),
-#             "Location": request.form["Location"],
-#             "Property_Type": request.form["Property_Type"]
-#         }
-
-#         df = pd.DataFrame([data])
-#         pred = model.predict(df)[0]
-#         prediction = f"₹ {pred:,.0f}"
-
-#     return render_template("index.html", prediction=prediction)
-
-# if __name__ == "__main__":
-#     app.run(debug=True)
-
-
 from flask import Flask, render_template, request
 import pickle
 import pandas as pd
